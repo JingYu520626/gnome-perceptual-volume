@@ -1,0 +1,10 @@
+{
+  "uuid": "perceptual-volume@jingyu.local",
+  "name": "感知音量",
+  "description": "将 GNOME 快速设置的音量条改为按感知响度（sone）等距调节，100% 以上保留 GNOME 原有的增强映射。",
+  "shell-version": [
+    "51"
+  ],
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.perceptual-volume"
+}

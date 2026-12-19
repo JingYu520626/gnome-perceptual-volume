@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.perceptual-volume"
+          path="/org/gnome/shell/extensions/perceptual-volume/">
+    <key name="curve" type="s">
+      <choices>
+        <choice value="perceptual"/>
+        <choice value="cubic"/>
+        <choice value="custom"/>
+      </choices>
+      <default>'perceptual'</default>
+      <summary>Loudness mapping</summary>
+      <description>
+        perceptual: slider linear in perceived loudness (sone);
+        cubic: GNOME's original cubic volume; custom: use the exponent below.
+      </description>
+    </key>
+    <key name="exponent" type="d">
+      <range min="0.5" max="4.0"/>
+      <default>1.6666666667</default>
+      <summary>Custom amplitude-curve exponent</summary>
+      <description>
+        Amplitude gain = slider^exponent. 5/3 gives equal perceived loudness
+        per slider step; 3 is GNOME's original cubic mapping. Only used when
+        the loudness mapping is set to custom.
+      </description>
+    </key>
+  </schema>
+</schemalist>
