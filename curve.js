@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 京羽
+//
 // Pure math for the perceptual volume mapping. No GNOME imports, so this can
 // also be tested with plain Node.js.
 //

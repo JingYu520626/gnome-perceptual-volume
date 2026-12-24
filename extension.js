@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 京羽
+//
 // Perceptual Volume — remap the GNOME Shell volume slider from PulseAudio's
 // cubic volume to an equal-loudness (sone) scale.
 //

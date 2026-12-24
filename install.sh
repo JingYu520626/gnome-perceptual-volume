@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-2.0-or-later
+# Copyright (C) 2026 京羽
 # 安装“感知音量”GNOME Shell 扩展。
 set -euo pipefail
 
@@ -22,7 +24,7 @@ rm -rf -- "$DEST"
 mkdir -p -- "$DEST/schemas" "$DEST/docs" "$DEST/tools"
 
 cp -- "$SRC_DIR/metadata.json" "$SRC_DIR/extension.js" "$SRC_DIR/curve.js" \
-    "$SRC_DIR/prefs.js" "$SRC_DIR/README.md" "$DEST/"
+    "$SRC_DIR/prefs.js" "$SRC_DIR/README.md" "$SRC_DIR/LICENSE" "$DEST/"
 cp -- "$SRC_DIR"/schemas/*.xml "$DEST/schemas/"
 cp -a -- "$SRC_DIR"/docs/. "$DEST/docs/"
 cp -a -- "$SRC_DIR"/tools/. "$DEST/tools/"

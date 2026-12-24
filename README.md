@@ -129,6 +129,7 @@ gsettings --schemadir "$S" set org.gnome.shell.extensions.perceptual-volume expo
 
 ## 7. 文件
 
+- `LICENSE`：GNU GPL v2 许可证全文；项目以 `GPL-2.0-or-later` 授权，源码文件顶部均带 SPDX 标识。
 - `install.sh`：从源码安装、编译 schema、写入启用列表。
 - `metadata.json`：扩展 UUID、名称、设置 schema。
 - `curve.js`：纯数学映射（无 GNOME 依赖，可用 Node 单独测试）。
@@ -153,3 +154,9 @@ gsettings --schemadir ~/.local/share/gnome-shell/extensions/perceptual-volume@ji
 ```
 
 （要先在删除目录前执行 reset；否则 schema 文件已删，只能等下次安装后再清。）
+
+## 9. 许可证
+
+本项目以 [GPL-2.0-or-later](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html) 授权，许可证全文见 [LICENSE](LICENSE)。
+
+这是自由软件：你可以再分发和/或修改它，但必须遵守 GNU 通用公共许可证的条款；本程序不提供任何担保。GNOME Shell 本身也以 GPL-2.0-or-later 授权，扩展运行时直接导入其模块，因此采用相同协议。
